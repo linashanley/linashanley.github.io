@@ -1,0 +1,15 @@
+---
+title: Projects
+---
+
+## Promoting Algebra Readiness (PAR)
+
+PAR is designed to improve students' understanding of rational numbers and prepare them for formal algebra.
+
+## PAR Squared
+
+Research focused on teacher experiences, implementation, and sustainability of mathematics interventions.
+
+## Early Numeracy Research
+
+Studies examining effective intervention practices for young learners.

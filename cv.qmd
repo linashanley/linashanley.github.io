@@ -1,0 +1,7 @@
+---
+title: CV
+---
+
+My current CV is available for download.
+
+[Download CV](files/Shanley_CV.pdf)

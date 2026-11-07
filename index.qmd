@@ -1,0 +1,68 @@
+---
+title: Home
+---
+
+![](images/lina-shanley-headshot.jpg){width=400px fig-align="center"}
+
+<div style="text-align:center; margin-top:20px;">
+
+# Lina Shanley, Ph.D.
+
+Associate Research Professor
+
+Center on Teaching and Learning  
+University of Oregon
+
+</div>
+
+<div style="text-align:center; font-size:1.1em; margin-top:15px;">
+
+[Google Scholar](https://scholar.google.com/citations?user=jdY9pggAAAAJ&hl=en) •
+[ORCID](https://orcid.org/0000-0001-6243-374X) •
+[LinkedIn](https://www.linkedin.com/in/lina-shanley-b8089925/)
+
+</div>
+
+---
+
+My research focuses on mathematics intervention, algebra readiness, early numeracy development, implementation science, and teacher perspectives on evidence-based instructional practices. Through partnerships with schools and educators, I seek to understand how research-based instructional programs can be implemented successfully and sustainably to improve mathematics outcomes for students experiencing difficulty learning mathematics.
+
+## Research Areas
+
+<div class="research-grid">
+
+<div class="research-card">
+
+### Mathematics Intervention
+
+Development and evaluation of intervention programs designed to improve mathematics outcomes for students experiencing mathematics difficulty.
+
+</div>
+
+<div class="research-card">
+
+### Algebra Readiness
+
+Research focused on rational number understanding, fractions, and preparation for formal algebra learning.
+
+</div>
+
+<div class="research-card">
+
+### Early Numeracy
+
+Investigation of foundational mathematical competencies and effective early intervention strategies.
+
+</div>
+
+<div class="research-card">
+
+### Implementation Science
+
+Understanding how evidence-based instructional programs are adopted, implemented, and sustained in authentic educational settings.
+
+</div>
+
+</div>
+
+
